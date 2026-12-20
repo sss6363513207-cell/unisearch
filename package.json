@@ -1,0 +1,25 @@
+{
+  "name": "university-document-search-mysql",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "setup": "node setup.js",
+    "test": "node --test tests/*.test.js",
+    "build": "vite build engines/4-interface --outDir ../../dist --emptyOutDir"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "fast-xml-parser": "^5.12.1",
+    "fflate": "^0.8.4",
+    "jsonwebtoken": "^9.0.3",
+    "multer": "^2.5.0",
+    "mysql2": "^3.27.0",
+    "prettier": "^3.10.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "vite": "^7.3.8"
+  }
+}
